@@ -1,0 +1,1170 @@
+{
+  "areas": [
+    {
+      "label": "80 m2",
+      "area": 80.0
+    },
+    {
+      "label": "100 m2",
+      "area": 100.0
+    },
+    {
+      "label": "150 m2",
+      "area": 150.0
+    },
+    {
+      "label": "200 m2",
+      "area": 200.0
+    }
+  ],
+  "residents": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "heatingSources": [
+    "Kocioł gazowy LPG z dzierżawionym przydomowym zbiornikiem",
+    "Kocioł gazowy LPG z własnym przydomowym zbiornikiem",
+    "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i dzierżawionym przydomowym zbiornikiem)",
+    "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i własnym przydomowym zbiornikiem)",
+    "Powietrzna pompa ciepła",
+    "Gruntowa pompa ciepła",
+    "Kocioł na pellet",
+    "Kocioł elektryczny",
+    "Kocioł na ekogroszek"
+  ],
+  "tables": {
+    "TABELA_CAP": [
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z dzierżawionym przydomowym zbiornikiem",
+        "Moc [kW]": 19,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 6600,
+        "Koszt montażu źródła ciepła [zł]": 7400,
+        "Koszt zbiornika LPG z montażem [zł]": 6500,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 500,
+        "Koszt źródła ciepła (urządzenie) [zł]": 3600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z dzierżawionym przydomowym zbiornikiem",
+        "Moc [kW]": 28,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 8100,
+        "Koszt montażu źródła ciepła [zł]": 7400,
+        "Koszt zbiornika LPG z montażem [zł]": 6500,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 500,
+        "Koszt źródła ciepła (urządzenie) [zł]": 5100,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z własnym przydomowym zbiornikiem",
+        "Moc [kW]": 19,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 6600,
+        "Koszt montażu źródła ciepła [zł]": 7400,
+        "Koszt zbiornika LPG z montażem [zł]": 14000,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 3600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 7500,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z własnym przydomowym zbiornikiem",
+        "Moc [kW]": 28,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 8100,
+        "Koszt montażu źródła ciepła [zł]": 7400,
+        "Koszt zbiornika LPG z montażem [zł]": 14000,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 5100,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 7500,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i dzierżawionym przydomowym zbiornikiem)",
+        "Moc [kW]": 6,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 26600,
+        "Koszt montażu źródła ciepła [zł]": 11000,
+        "Koszt zbiornika LPG z montażem [zł]": 6500,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 500,
+        "Koszt źródła ciepła (urządzenie) [zł]": 23600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i dzierżawionym przydomowym zbiornikiem)",
+        "Moc [kW]": 8,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 28600,
+        "Koszt montażu źródła ciepła [zł]": 11000,
+        "Koszt zbiornika LPG z montażem [zł]": 6500,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 500,
+        "Koszt źródła ciepła (urządzenie) [zł]": 25600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i dzierżawionym przydomowym zbiornikiem)",
+        "Moc [kW]": 12,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 31600,
+        "Koszt montażu źródła ciepła [zł]": 11000,
+        "Koszt zbiornika LPG z montażem [zł]": 6500,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 500,
+        "Koszt źródła ciepła (urządzenie) [zł]": 28600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i dzierżawionym przydomowym zbiornikiem)",
+        "Moc [kW]": 16,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 44600,
+        "Koszt montażu źródła ciepła [zł]": 11000,
+        "Koszt zbiornika LPG z montażem [zł]": 6500,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 500,
+        "Koszt źródła ciepła (urządzenie) [zł]": 41600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i dzierżawionym przydomowym zbiornikiem)",
+        "Moc [kW]": 24,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 46600,
+        "Koszt montażu źródła ciepła [zł]": 11000,
+        "Koszt zbiornika LPG z montażem [zł]": 6500,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 500,
+        "Koszt źródła ciepła (urządzenie) [zł]": 43600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i dzierżawionym przydomowym zbiornikiem)",
+        "Moc [kW]": 28,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 52600,
+        "Koszt montażu źródła ciepła [zł]": 11000,
+        "Koszt zbiornika LPG z montażem [zł]": 6500,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 500,
+        "Koszt źródła ciepła (urządzenie) [zł]": 49600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i własnym przydomowym zbiornikiem)",
+        "Moc [kW]": 6,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 26600,
+        "Koszt montażu źródła ciepła [zł]": 11000,
+        "Koszt zbiornika LPG z montażem [zł]": 14000,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 23600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 7500,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i własnym przydomowym zbiornikiem)",
+        "Moc [kW]": 8,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 28600,
+        "Koszt montażu źródła ciepła [zł]": 11000,
+        "Koszt zbiornika LPG z montażem [zł]": 14000,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 25600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 7500,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i własnym przydomowym zbiornikiem)",
+        "Moc [kW]": 12,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 31600,
+        "Koszt montażu źródła ciepła [zł]": 11000,
+        "Koszt zbiornika LPG z montażem [zł]": 14000,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 28600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 7500,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i własnym przydomowym zbiornikiem)",
+        "Moc [kW]": 16,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 44600,
+        "Koszt montażu źródła ciepła [zł]": 11000,
+        "Koszt zbiornika LPG z montażem [zł]": 14000,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 41600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 7500,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i własnym przydomowym zbiornikiem)",
+        "Moc [kW]": 24,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 46600,
+        "Koszt montażu źródła ciepła [zł]": 11000,
+        "Koszt zbiornika LPG z montażem [zł]": 14000,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 43600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 7500,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i własnym przydomowym zbiornikiem)",
+        "Moc [kW]": 28,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 52600,
+        "Koszt montażu źródła ciepła [zł]": 11000,
+        "Koszt zbiornika LPG z montażem [zł]": 14000,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 49600,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 7500,
+        "Koszt montażu zbiornika LPG [zł]": 6500,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Moc [kW]": 6,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 23000,
+        "Koszt montażu źródła ciepła [zł]": 8875,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 20000,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Moc [kW]": 8,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 25000,
+        "Koszt montażu źródła ciepła [zł]": 8875,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 22000,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Moc [kW]": 12,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 28000,
+        "Koszt montażu źródła ciepła [zł]": 8875,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 25000,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Moc [kW]": 16,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 41000,
+        "Koszt montażu źródła ciepła [zł]": 8875,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 38000,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Moc [kW]": 24,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 43000,
+        "Koszt montażu źródła ciepła [zł]": 8875,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 40000,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Moc [kW]": 28,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 49000,
+        "Koszt montażu źródła ciepła [zł]": 8875,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 46000,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Moc [kW]": 6,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 33000,
+        "Koszt montażu źródła ciepła [zł]": 15000,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 10530,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 30000,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Moc [kW]": 8,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 36500,
+        "Koszt montażu źródła ciepła [zł]": 15000,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 14040,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 33500,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Moc [kW]": 12,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 44500,
+        "Koszt montażu źródła ciepła [zł]": 15000,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 21060,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 41500,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Moc [kW]": 16,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 52000,
+        "Koszt montażu źródła ciepła [zł]": 15000,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 28080,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 49000,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Moc [kW]": 24,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 67500,
+        "Koszt montażu źródła ciepła [zł]": 15000,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 42120,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 64500,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Moc [kW]": 28,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 75500,
+        "Koszt montażu źródła ciepła [zł]": 15000,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 49140,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 72500,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł na pellet",
+        "Moc [kW]": 12,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 17800,
+        "Koszt montażu źródła ciepła [zł]": 3810,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 14800,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł na pellet",
+        "Moc [kW]": 28,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 23000,
+        "Koszt montażu źródła ciepła [zł]": 3810,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 20000,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł elektryczny",
+        "Moc [kW]": 6,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 6350,
+        "Koszt montażu źródła ciepła [zł]": 2090,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 3350,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł elektryczny",
+        "Moc [kW]": 8,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 6350,
+        "Koszt montażu źródła ciepła [zł]": 2090,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 3350,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł elektryczny",
+        "Moc [kW]": 12,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 6350,
+        "Koszt montażu źródła ciepła [zł]": 2090,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 3350,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł elektryczny",
+        "Moc [kW]": 16,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 7070,
+        "Koszt montażu źródła ciepła [zł]": 2090,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 4070,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł elektryczny",
+        "Moc [kW]": 24,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 7070,
+        "Koszt montażu źródła ciepła [zł]": 2090,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 4070,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł elektryczny",
+        "Moc [kW]": 28,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 7070,
+        "Koszt montażu źródła ciepła [zł]": 2090,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 4070,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł na ekogroszek",
+        "Moc [kW]": 8,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 13350,
+        "Koszt montażu źródła ciepła [zł]": 3810,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 10350,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł na ekogroszek",
+        "Moc [kW]": 12,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 13350,
+        "Koszt montażu źródła ciepła [zł]": 3810,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 10350,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł na ekogroszek",
+        "Moc [kW]": 16,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 13350,
+        "Koszt montażu źródła ciepła [zł]": 3810,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 10350,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł na ekogroszek",
+        "Moc [kW]": 24,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 15900,
+        "Koszt montażu źródła ciepła [zł]": 3810,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 12900,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł na ekogroszek",
+        "Moc [kW]": 28,
+        "Koszt źródła ciepła ze zbiornikiem C.W.U i buforem CO [zł]": 15900,
+        "Koszt montażu źródła ciepła [zł]": 3810,
+        "Koszt zbiornika LPG z montażem [zł]": 0,
+        "Koszt odwiertu do gruntowej pompy ciepła [zł]": 0,
+        "Roczny koszt dzierżawy zbiornika [zł]": 0,
+        "Koszt źródła ciepła (urządzenie) [zł]": 12900,
+        "Koszt bufora do CO oraz zbiornika C.W.U 100l  [zł]": 3000,
+        "Koszt zbiornika LPG [zł]": 0,
+        "Koszt montażu zbiornika LPG [zł]": 0,
+        "Komentarz": null
+      }
+    ],
+    "TAB_col_cap": [
+      {
+        "Minimalna liczba osób": 1,
+        "Maksymalna liczba osób": 3,
+        "Koszt brutto zakupu kolektora [zł]": 5600,
+        "Max. zużycie ciepłej wody [l] /wg. producenta/": 150,
+        "Koszt montażu instalacji brutto [zł]": 2000,
+        "Powierzchnia kolektora [m2]": 3.61,
+        "Wskaźnik powierzchni na osobę - max \n[m2/os]": 3.61,
+        "Wskaźnik powierzchni na osobę - min \n[m2/os]2": 1.2033333333333334
+      },
+      {
+        "Minimalna liczba osób": 4,
+        "Maksymalna liczba osób": 5,
+        "Koszt brutto zakupu kolektora [zł]": 7900,
+        "Max. zużycie ciepłej wody [l] /wg. producenta/": 170,
+        "Koszt montażu instalacji brutto [zł]": 2821.4285714285716,
+        "Powierzchnia kolektora [m2]": 4.88,
+        "Wskaźnik powierzchni na osobę - max \n[m2/os]": 1.22,
+        "Wskaźnik powierzchni na osobę - min \n[m2/os]2": 0.976
+      },
+      {
+        "Minimalna liczba osób": 6,
+        "Maksymalna liczba osób": 7,
+        "Koszt brutto zakupu kolektora [zł]": 8200,
+        "Max. zużycie ciepłej wody [l] /wg. producenta/": 270,
+        "Koszt montażu instalacji brutto [zł]": 2928.5714285714284,
+        "Powierzchnia kolektora [m2]": 7.22,
+        "Wskaźnik powierzchni na osobę - max \n[m2/os]": 1.2033333333333334,
+        "Wskaźnik powierzchni na osobę - min \n[m2/os]2": 1.0314285714285714
+      }
+    ],
+    "SPR": [
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z dzierżawionym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Bardzo stary dom, bez ocieplenia, z klasycznymi grzejnikami",
+        "eta /SCOP": 0.9,
+        "Komentarz": "(bardzo rzadka kondensacja)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z dzierżawionym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Dom z lat 70tych i 80tych, ze słabym ociepleniem i klasycznymi grzejnikami ",
+        "eta /SCOP": 0.9,
+        "Komentarz": "(bardzo rzadka kondensacja)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z dzierżawionym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Dom z lat 90tych, przeciętnym ociepleniem i klasycznymi grzejnikami",
+        "eta /SCOP": 0.9,
+        "Komentarz": "(bardzo rzadka kondensacja)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z dzierżawionym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Dom wybudowany po roku 2000, z dobrym ociepleniem i klasycznymi grzejnikami",
+        "eta /SCOP": 0.92,
+        "Komentarz": "(kondensacja częściowo może zachodzić)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z dzierżawionym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Dom wybudowany po roku 2000, z dobrym ociepleniem i ogrzewaniem podłogowym",
+        "eta /SCOP": 0.98,
+        "Komentarz": "(pełna kondensacja)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z dzierżawionym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Nowy, dobrze ocieplony dom z klasycznymi grzejnikami",
+        "eta /SCOP": 0.92,
+        "Komentarz": "(kondensacja częściowo może zachodzić)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z dzierżawionym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Nowy, dobrze ocieplony dom z ogrzewaniem podłogowym",
+        "eta /SCOP": 0.98,
+        "Komentarz": "(pełna kondensacja)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z własnym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Bardzo stary dom, bez ocieplenia, z klasycznymi grzejnikami",
+        "eta /SCOP": 0.9,
+        "Komentarz": "(bardzo rzadka kondensacja)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z własnym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Dom z lat 70tych i 80tych, ze słabym ociepleniem i klasycznymi grzejnikami ",
+        "eta /SCOP": 0.9,
+        "Komentarz": "(bardzo rzadka kondensacja)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z własnym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Dom z lat 90tych, przeciętnym ociepleniem i klasycznymi grzejnikami",
+        "eta /SCOP": 0.9,
+        "Komentarz": "(bardzo rzadka kondensacja)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z własnym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Dom wybudowany po roku 2000, z dobrym ociepleniem i klasycznymi grzejnikami",
+        "eta /SCOP": 0.92,
+        "Komentarz": "(kondensacja częściowo może zachodzić)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z własnym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Dom wybudowany po roku 2000, z dobrym ociepleniem i ogrzewaniem podłogowym",
+        "eta /SCOP": 0.98,
+        "Komentarz": "(pełna kondensacja)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z własnym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Nowy, dobrze ocieplony dom z klasycznymi grzejnikami",
+        "eta /SCOP": 0.92,
+        "Komentarz": "(kondensacja częściowo może zachodzić)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł gazowy LPG z własnym przydomowym zbiornikiem",
+        "Rodzaj domu i instalacji grzewczej": "Nowy, dobrze ocieplony dom z ogrzewaniem podłogowym",
+        "eta /SCOP": 0.98,
+        "Komentarz": "(pełna kondensacja)"
+      },
+      {
+        "Źródło ogrzewania": "Kocioł na pellet",
+        "Rodzaj domu i instalacji grzewczej": null,
+        "eta /SCOP": 0.88,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł elektryczny",
+        "Rodzaj domu i instalacji grzewczej": null,
+        "eta /SCOP": 0.99,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Kocioł na ekogroszek",
+        "Rodzaj domu i instalacji grzewczej": null,
+        "eta /SCOP": 0.85,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Bardzo stary dom, bez ocieplenia, z klasycznymi grzejnikami",
+        "eta /SCOP": 2.5,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Dom z lat 70tych i 80tych, ze słabym ociepleniem i klasycznymi grzejnikami ",
+        "eta /SCOP": 2.65,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Dom z lat 90tych, przeciętnym ociepleniem i klasycznymi grzejnikami",
+        "eta /SCOP": 2.8,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Dom wybudowany po roku 2000, z dobrym ociepleniem i klasycznymi grzejnikami",
+        "eta /SCOP": 3,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Dom wybudowany po roku 2000, z dobrym ociepleniem i ogrzewaniem podłogowym",
+        "eta /SCOP": 4,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Nowy, dobrze ocieplony dom z klasycznymi grzejnikami",
+        "eta /SCOP": 3.5,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Powietrzna pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Nowy, dobrze ocieplony dom z ogrzewaniem podłogowym",
+        "eta /SCOP": 4.5,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i dzierżawionym przydomowym zbiornikiem)",
+        "Rodzaj domu i instalacji grzewczej": null,
+        "eta /SCOP": 4.5,
+        "Komentarz": "Wartość dla powietrznej pompy ciepła w układzie hybrydowym."
+      },
+      {
+        "Źródło ogrzewania": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i własnym przydomowym zbiornikiem)",
+        "Rodzaj domu i instalacji grzewczej": null,
+        "eta /SCOP": 4.5,
+        "Komentarz": "Wartość dla powietrznej pompy ciepła w układzie hybrydowym."
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Bardzo stary dom, bez ocieplenia, z klasycznymi grzejnikami",
+        "eta /SCOP": 3,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Dom z lat 70tych i 80tych, ze słabym ociepleniem i klasycznymi grzejnikami ",
+        "eta /SCOP": 3.15,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Dom z lat 90tych, przeciętnym ociepleniem i klasycznymi grzejnikami",
+        "eta /SCOP": 3.3,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Dom wybudowany po roku 2000, z dobrym ociepleniem i klasycznymi grzejnikami",
+        "eta /SCOP": 3.5,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Dom wybudowany po roku 2000, z dobrym ociepleniem i ogrzewaniem podłogowym",
+        "eta /SCOP": 4.5,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Nowy, dobrze ocieplony dom z klasycznymi grzejnikami",
+        "eta /SCOP": 4,
+        "Komentarz": null
+      },
+      {
+        "Źródło ogrzewania": "Gruntowa pompa ciepła",
+        "Rodzaj domu i instalacji grzewczej": "Nowy, dobrze ocieplony dom z ogrzewaniem podłogowym",
+        "eta /SCOP": 5,
+        "Komentarz": null
+      }
+    ],
+    "Podgrzew_wody": [
+      {
+        "Zużycie ciepłej wody\nl / os. / dobę": 50,
+        "Temperatura wody zimnej \n[st. Celcjusza]": 10,
+        "Temperatura wody gorącej w zbiorniku [st. Celcjusza]": 55,
+        "Energia niezbędna do podgrzania wody na osobę w ciągu doby \n \n[kWh/os./24h]": 2.61675,
+        "Energia niezbędna do podgrzania wody na osobę w ciągu roku (obliczono dla 365 dni) \n \n[kWh/os./rok]": 955.1137500000001
+      }
+    ],
+    "Kolektor_udz": [
+      {
+        "Wybór": "Nie mam i nie planuję ",
+        "Udział kolektorów w pokryciu energii na ogrzewanie wody użytkowej": 0
+      },
+      {
+        "Wybór": "Mam zamontowany w domu",
+        "Udział kolektorów w pokryciu energii na ogrzewanie wody użytkowej": 0.55
+      },
+      {
+        "Wybór": "Nie mam, ale chcę zamontować",
+        "Udział kolektorów w pokryciu energii na ogrzewanie wody użytkowej": 0.55
+      }
+    ],
+    "EU_CO_scen": [
+      {
+        "Scenariusz efektywności energetycznej budynku": "Bardzo stary dom, bez ocieplenia, z klasycznymi grzejnikami",
+        "Energia użytkowa - dolny zakres": 220,
+        "Energia użytkowa - górny zakres": 260,
+        "Energia użytkowa przyjęta do obliczeń": 240,
+        "Rodzaj instalacji grzewczej w budynku\nHT - instalacja wysokotemperaturowa, klasyczne grzejniki\nLT - instalacja niskotemperaturowa, podłogówka, konwektory": "HT"
+      },
+      {
+        "Scenariusz efektywności energetycznej budynku": "Dom z lat 70tych i 80tych, ze słabym ociepleniem i klasycznymi grzejnikami ",
+        "Energia użytkowa - dolny zakres": 140,
+        "Energia użytkowa - górny zakres": 220,
+        "Energia użytkowa przyjęta do obliczeń": 180,
+        "Rodzaj instalacji grzewczej w budynku\nHT - instalacja wysokotemperaturowa, klasyczne grzejniki\nLT - instalacja niskotemperaturowa, podłogówka, konwektory": "HT"
+      },
+      {
+        "Scenariusz efektywności energetycznej budynku": "Dom z lat 90tych, przeciętnym ociepleniem i klasycznymi grzejnikami",
+        "Energia użytkowa - dolny zakres": 125,
+        "Energia użytkowa - górny zakres": 160,
+        "Energia użytkowa przyjęta do obliczeń": 142.5,
+        "Rodzaj instalacji grzewczej w budynku\nHT - instalacja wysokotemperaturowa, klasyczne grzejniki\nLT - instalacja niskotemperaturowa, podłogówka, konwektory": "HT"
+      },
+      {
+        "Scenariusz efektywności energetycznej budynku": "Dom wybudowany po roku 2000, z dobrym ociepleniem i klasycznymi grzejnikami",
+        "Energia użytkowa - dolny zakres": 100,
+        "Energia użytkowa - górny zakres": 120,
+        "Energia użytkowa przyjęta do obliczeń": 110,
+        "Rodzaj instalacji grzewczej w budynku\nHT - instalacja wysokotemperaturowa, klasyczne grzejniki\nLT - instalacja niskotemperaturowa, podłogówka, konwektory": "HT"
+      },
+      {
+        "Scenariusz efektywności energetycznej budynku": "Dom wybudowany po roku 2000, z dobrym ociepleniem i ogrzewaniem podłogowym",
+        "Energia użytkowa - dolny zakres": 100,
+        "Energia użytkowa - górny zakres": 120,
+        "Energia użytkowa przyjęta do obliczeń": 110,
+        "Rodzaj instalacji grzewczej w budynku\nHT - instalacja wysokotemperaturowa, klasyczne grzejniki\nLT - instalacja niskotemperaturowa, podłogówka, konwektory": "LT"
+      },
+      {
+        "Scenariusz efektywności energetycznej budynku": "Nowy, dobrze ocieplony dom z klasycznymi grzejnikami",
+        "Energia użytkowa - dolny zakres": 40,
+        "Energia użytkowa - górny zakres": 70,
+        "Energia użytkowa przyjęta do obliczeń": 55,
+        "Rodzaj instalacji grzewczej w budynku\nHT - instalacja wysokotemperaturowa, klasyczne grzejniki\nLT - instalacja niskotemperaturowa, podłogówka, konwektory": "HT"
+      },
+      {
+        "Scenariusz efektywności energetycznej budynku": "Nowy, dobrze ocieplony dom z ogrzewaniem podłogowym",
+        "Energia użytkowa - dolny zakres": 40,
+        "Energia użytkowa - górny zakres": 70,
+        "Energia użytkowa przyjęta do obliczeń": 55,
+        "Rodzaj instalacji grzewczej w budynku\nHT - instalacja wysokotemperaturowa, klasyczne grzejniki\nLT - instalacja niskotemperaturowa, podłogówka, konwektory": "LT"
+      }
+    ],
+    "Tabela8": [
+      {
+        "T_eq_heat": "Równoważny czas pełnego obciążenia",
+        "t [h]": 1800
+      }
+    ],
+    "Tabela12": [
+      {
+        "Rodzaj domu i instalacji grzewczej": "Bardzo stary dom, bez ocieplenia, z klasycznymi grzejnikami",
+        "Udział pompy ciepła w pokryciu zapotrzebowania na energię użytkową": 0.3,
+        "Udział kotła LPG w pokryciu zapotrzebowania na energię użytkową": 0.7
+      },
+      {
+        "Rodzaj domu i instalacji grzewczej": "Dom z lat 70tych i 80tych, ze słabym ociepleniem i klasycznymi grzejnikami ",
+        "Udział pompy ciepła w pokryciu zapotrzebowania na energię użytkową": 0.4,
+        "Udział kotła LPG w pokryciu zapotrzebowania na energię użytkową": 0.6
+      },
+      {
+        "Rodzaj domu i instalacji grzewczej": "Dom z lat 90tych, przeciętnym ociepleniem i klasycznymi grzejnikami",
+        "Udział pompy ciepła w pokryciu zapotrzebowania na energię użytkową": 0.6,
+        "Udział kotła LPG w pokryciu zapotrzebowania na energię użytkową": 0.4
+      },
+      {
+        "Rodzaj domu i instalacji grzewczej": "Dom wybudowany po roku 2000, z dobrym ociepleniem i klasycznymi grzejnikami",
+        "Udział pompy ciepła w pokryciu zapotrzebowania na energię użytkową": 0.7,
+        "Udział kotła LPG w pokryciu zapotrzebowania na energię użytkową": 0.30000000000000004
+      },
+      {
+        "Rodzaj domu i instalacji grzewczej": "Dom wybudowany po roku 2000, z dobrym ociepleniem i ogrzewaniem podłogowym",
+        "Udział pompy ciepła w pokryciu zapotrzebowania na energię użytkową": 0.8,
+        "Udział kotła LPG w pokryciu zapotrzebowania na energię użytkową": 0.19999999999999996
+      },
+      {
+        "Rodzaj domu i instalacji grzewczej": "Nowy, dobrze ocieplony dom z klasycznymi grzejnikami",
+        "Udział pompy ciepła w pokryciu zapotrzebowania na energię użytkową": 0.7,
+        "Udział kotła LPG w pokryciu zapotrzebowania na energię użytkową": 0.30000000000000004
+      },
+      {
+        "Rodzaj domu i instalacji grzewczej": "Nowy, dobrze ocieplony dom z ogrzewaniem podłogowym",
+        "Udział pompy ciepła w pokryciu zapotrzebowania na energię użytkową": 0.8,
+        "Udział kotła LPG w pokryciu zapotrzebowania na energię użytkową": 0.19999999999999996
+      }
+    ],
+    "Tabela13": [
+      {
+        "Rodzaj paliwa / energii": "en. elektryczna",
+        "Ceny paliwa/energii per jednostka - kWh/ l / kg  [zł]": 1.07,
+        "Ceny paliwa/energii per kWh [zł]": 1.07
+      },
+      {
+        "Rodzaj paliwa / energii": "LPG",
+        "Ceny paliwa/energii per jednostka - kWh/ l / kg  [zł]": 2.27,
+        "Ceny paliwa/energii per kWh [zł]": 0.3416387959866221
+      },
+      {
+        "Rodzaj paliwa / energii": "pellet",
+        "Ceny paliwa/energii per jednostka - kWh/ l / kg  [zł]": 1.48,
+        "Ceny paliwa/energii per kWh [zł]": 0.30445714285714287
+      },
+      {
+        "Rodzaj paliwa / energii": "ekogroszek ",
+        "Ceny paliwa/energii per jednostka - kWh/ l / kg  [zł]": 1.512,
+        "Ceny paliwa/energii per kWh [zł]": 0.20540377358490566
+      }
+    ],
+    "Tabela15": [
+      {
+        "ŹRÓDŁO OGRZEWANIA": "Kocioł gazowy LPG z dzierżawionym przydomowym zbiornikiem",
+        "Rodzaj paliwa": "LPG",
+        "kWh / jedn [kg lub l]": 6.644444444444444,
+        "Kaloryczność [MJ/jedn]": 46
+      },
+      {
+        "ŹRÓDŁO OGRZEWANIA": "Kocioł gazowy LPG z własnym przydomowym zbiornikiem",
+        "Rodzaj paliwa": "LPG",
+        "kWh / jedn [kg lub l]": 6.644444444444444,
+        "Kaloryczność [MJ/jedn]": 46
+      },
+      {
+        "ŹRÓDŁO OGRZEWANIA": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i dzierżawionym przydomowym zbiornikiem)",
+        "Rodzaj paliwa": "en. elektryczna",
+        "kWh / jedn [kg lub l]": 1,
+        "Kaloryczność [MJ/jedn]": null
+      },
+      {
+        "ŹRÓDŁO OGRZEWANIA": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i własnym przydomowym zbiornikiem)",
+        "Rodzaj paliwa": "en. elektryczna",
+        "kWh / jedn [kg lub l]": 1,
+        "Kaloryczność [MJ/jedn]": null
+      },
+      {
+        "ŹRÓDŁO OGRZEWANIA": "Powietrzna pompa ciepła",
+        "Rodzaj paliwa": "en. elektryczna",
+        "kWh / jedn [kg lub l]": 1,
+        "Kaloryczność [MJ/jedn]": null
+      },
+      {
+        "ŹRÓDŁO OGRZEWANIA": "Gruntowa pompa ciepła",
+        "Rodzaj paliwa": "en. elektryczna",
+        "kWh / jedn [kg lub l]": 1,
+        "Kaloryczność [MJ/jedn]": null
+      },
+      {
+        "ŹRÓDŁO OGRZEWANIA": "Kocioł na pellet",
+        "Rodzaj paliwa": "pellet",
+        "kWh / jedn [kg lub l]": 4.861111111111111,
+        "Kaloryczność [MJ/jedn]": 17.5
+      },
+      {
+        "ŹRÓDŁO OGRZEWANIA": "Kocioł elektryczny",
+        "Rodzaj paliwa": "en. elektryczna",
+        "kWh / jedn [kg lub l]": 1,
+        "Kaloryczność [MJ/jedn]": null
+      },
+      {
+        "ŹRÓDŁO OGRZEWANIA": "Kocioł na ekogroszek",
+        "Rodzaj paliwa": "ekogroszek ",
+        "kWh / jedn [kg lub l]": 7.361111111111111,
+        "Kaloryczność [MJ/jedn]": 26.5
+      }
+    ],
+    "Tabela2": [
+      {
+        "Rodzaj domu i instalacji grzewczej": "Bardzo stary dom, bez ocieplenia, z klasycznymi grzejnikami",
+        "200 m2": 26.666666666666668,
+        "150 m2": 20,
+        "100 m2": 13.333333333333334,
+        "80 m2": 10.666666666666666,
+        "Wskaźnik W/m2": 133.33333333333334
+      },
+      {
+        "Rodzaj domu i instalacji grzewczej": "Dom z lat 70tych i 80tych, ze słabym ociepleniem i klasycznymi grzejnikami ",
+        "200 m2": 20,
+        "150 m2": 15,
+        "100 m2": 10,
+        "80 m2": 8,
+        "Wskaźnik W/m2": 100
+      },
+      {
+        "Rodzaj domu i instalacji grzewczej": "Dom z lat 90tych, przeciętnym ociepleniem i klasycznymi grzejnikami",
+        "200 m2": 15.833333333333334,
+        "150 m2": 11.875,
+        "100 m2": 7.916666666666667,
+        "80 m2": 6.333333333333333,
+        "Wskaźnik W/m2": 79.16666666666667
+      },
+      {
+        "Rodzaj domu i instalacji grzewczej": "Dom wybudowany po roku 2000, z dobrym ociepleniem i klasycznymi grzejnikami",
+        "200 m2": 12.222222222222221,
+        "150 m2": 9.166666666666666,
+        "100 m2": 6.111111111111111,
+        "80 m2": 4.888888888888889,
+        "Wskaźnik W/m2": 61.11111111111111
+      },
+      {
+        "Rodzaj domu i instalacji grzewczej": "Dom wybudowany po roku 2000, z dobrym ociepleniem i ogrzewaniem podłogowym",
+        "200 m2": 12.222222222222221,
+        "150 m2": 9.166666666666666,
+        "100 m2": 6.111111111111111,
+        "80 m2": 4.888888888888889,
+        "Wskaźnik W/m2": 61.11111111111111
+      },
+      {
+        "Rodzaj domu i instalacji grzewczej": "Nowy, dobrze ocieplony dom z klasycznymi grzejnikami",
+        "200 m2": 6.111111111111111,
+        "150 m2": 4.583333333333333,
+        "100 m2": 3.0555555555555554,
+        "80 m2": 2.4444444444444446,
+        "Wskaźnik W/m2": 30.555555555555554
+      },
+      {
+        "Rodzaj domu i instalacji grzewczej": "Nowy, dobrze ocieplony dom z ogrzewaniem podłogowym",
+        "200 m2": 6.111111111111111,
+        "150 m2": 4.583333333333333,
+        "100 m2": 3.0555555555555554,
+        "80 m2": 2.4444444444444446,
+        "Wskaźnik W/m2": 30.555555555555554
+      }
+    ]
+  },
+  "fuelConv": [
+    {
+      "source": "Kocioł gazowy LPG z dzierżawionym przydomowym zbiornikiem",
+      "fuel": "LPG",
+      "kwh_per_unit": 6.644444444444444
+    },
+    {
+      "source": "Kocioł gazowy LPG z własnym przydomowym zbiornikiem",
+      "fuel": "LPG",
+      "kwh_per_unit": 6.644444444444444
+    },
+    {
+      "source": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i dzierżawionym przydomowym zbiornikiem)",
+      "fuel": "en. elektryczna",
+      "kwh_per_unit": 1
+    },
+    {
+      "source": "Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i własnym przydomowym zbiornikiem)",
+      "fuel": "en. elektryczna",
+      "kwh_per_unit": 1
+    },
+    {
+      "source": "Powietrzna pompa ciepła",
+      "fuel": "en. elektryczna",
+      "kwh_per_unit": 1
+    },
+    {
+      "source": "Gruntowa pompa ciepła",
+      "fuel": "en. elektryczna",
+      "kwh_per_unit": 1
+    },
+    {
+      "source": "Kocioł na pellet",
+      "fuel": "pellet",
+      "kwh_per_unit": 4.861111111111111
+    },
+    {
+      "source": "Kocioł elektryczny",
+      "fuel": "en. elektryczna",
+      "kwh_per_unit": 1
+    },
+    {
+      "source": "Kocioł na ekogroszek",
+      "fuel": "ekogroszek ",
+      "kwh_per_unit": 7.361111111111111
+    }
+  ],
+  "fuelPrice": {
+    "en. elektryczna": 1.07,
+    "LPG": 2.27,
+    "pellet": 1.48,
+    "ekogroszek": 1.512
+  },
+  "lpgPrice": 2.27,
+  "descByHouseType": {
+    "Bardzo stary dom bez ocieplenia z klasycznymi grzejnikami": "Dom zbudowany przed 1970 rokiem, zwykle z grubymi ścianami, ale bez izolacji ścian, podłogi czy dachu. Często ma słabe okna i nieszczelne drzwi, więc straty ciepła są bardzo duże. Instalacja to klasyczne grzejniki, które potrzebują wysokiej temperatury wody (w praktyce około 70–80°C), żeby faktycznie ogrzać pomieszczenia. Zimą „ciągnie” od podłogi i od ścian, a ciepło ucieka szybko. Nawet gdy grzejniki pracują mocno, bywa trudno osiągnąć komfortową temperaturę.",
+    "Dom z lat 70-tych lub 80-tych ze słabym ociepleniem i klasycznymi grzejnikami": "Dom z lat 70. lub 80., który ma już jakieś docieplenie ścian (zwykle cienką warstwę styropianu 4-6 cm), ale często jest ono wykonane w starym standardzie. Dach bywa tylko częściowo ocieplony (5-10 cm), a okna są wymienione „po kawałku”. Instalacja to nadal klasyczne grzejniki, które wymagają wysokiej temperaturze wody, żeby zrekompensować straty ciepła. Mieszkańcy częściej czują komfort w salonie niż w sypialniach czy łazience, a po przykręceniu ogrzewania dom potrafi tracić komfort w ciągu kilku godzin.",
+    "Dom z lat 90-tych z przeciętnym ociepleniem i klasycznymi grzejnikami": "Dom z końcówki XX wieku, zwykle z warstwą ocieplenia ścian rzędu 8–10 cm styropianu lub wełny, przyzwoicie ocieplonym dachem (około 10–15 cm izolacji) i w miarę szczelnymi oknami dwuszybowymi. Podłoga bywa ocieplona cienką warstwą izolacji (3–5 cm), ale nie jest to reguła dla całego budynku. Wentylacja wciąż jest grawitacyjna, ale uszczelki i lepsze okna ograniczają niekontrolowane przedmuchy. Instalacja grzewcza to grzejniki na wodę o wysokiej temperaturze, choć w takim domu można już nieco obniżyć temperaturę zasilania w stosunku do starszych budynków. Dom nie wychładza się dramatycznie, ale gdy ogrzewanie przestaje działać, różnice odczuwa się po kilku godzinach.",
+    "Dom wybudowany po roku 2000 z dobrym ociepleniem i klasycznymi grzejnikami": "Dom zbudowany po 2000 roku, zwykle z dobrą izolacją ścian (12–15 cm) i dachu (15–20 cm), szczelniejszymi oknami i poprawionymi detalami konstrukcyjnymi. Instalacja jest oparta na klasycznych grzejnikach, ale dzięki lepszemu ociepleniu zapotrzebowanie na ciepło jest niższe. Temperatura zasilania grzejników może być już niższa niż w starszych domach, choć nadal wyższa niż w podłogówce. Dom jest stabilny termicznie: raz nagrzany nie stygnie szybko, a komfort jest łatwiejszy do utrzymania. W praktyce użytkownicy rzadziej czują „zimne ściany”, a rachunki są wyraźnie niższe niż w budynkach z lat 90. Nawet przy mrozie dom utrzymuje temperaturę dłużej i łatwiej sterować ogrzewaniem.",
+    "Dom wybudowany po roku 2000 z dobrym ociepleniem i ogrzewaniem podłogowym": "Powłoka cieplna jest taka sama jak w budynku ze scenariusza D z dobrą izolacją ścian (12–15 cm) i dachu (15–20 cm), ale instalacja grzewcza to ogrzewanie podłogowe. Dzięki temu dom może pracować na niższej temperaturze zasilania (około 30–40°C), co znacznie zwiększa efektywność pomp ciepła. Podłoga jest zwykle przynajmniej częściowo ocieplona, a przy lepszej szczelności okien przeciągi są znacznie rzadsze. Dom, w którym nie ma zimnych stref ani „gorących grzejników” — ciepło jest równomierne i przyjemne - trzyma temperaturę stabilnie, a komfort jest wysoki.",
+    "Nowy, dobrze ocieplony dom z klasycznymi grzejnikami": "Nowoczesny budynek z bardzo dobrą izolacją ścian (15–20 cm), dachu (20–30 cm) i podłogi oraz szczelnymi oknami (często trzyszybowymi). W praktyce straty ciepła są niewielkie, a system grzewczy może być mniejszy. Instalacja jest nowa i dobrze dobrana do zapotrzebowania domu. Dom niemal nie stygnie – nawet po całonocnym wyłączeniu ogrzewania temperatura spada niewiele. Komfort jest stabilny, a rachunki zwykle niższe. Ciepło osiąga się bez rozgrzewania grzejników do wysokich temperatur.",
+    "Nowy, dobrze ocieplony dom z ogrzewaniem podłogowym": "Najbardziej zaawansowany wariant: świetnie ocieplony dom z izolacją ścian (15–20 cm), dachu (20–30 cm) i podłogi oraz trzyszybowymi oknami – szczelny i stabilny termicznie, z ogrzewaniem podłogowym. Taka instalacja pozwala pracować na bardzo niskich temperaturach zasilania, a dzięki masie podłogi system ma dużą bezwładność reagując bardzo wolno na zmiany temperatury na zewnątrz. Dom, w którym zawsze jest równomiernie ciepło, a komfort bardzo wysoki. Nawet przy dużych wahaniach pogody temperatura w środku jest stabilna.",
+    "Układ strony": "",
+    "1. Poziom - Powierzchnia domu, Liczba osób w gospodarstwie itd. (wszystkie pozycje jak obecnie)": "",
+    "2. Opis scenariusza": "",
+    "3. Koszt inwestycji - Średni miesięczny koszt ogrzewania… - Łączny koszt po 5 latach (każdy z tych kafelków mógłby być innym kolorem)": "",
+    "4. Składniki kosztu (jak obecnie)": "",
+    "Ważna prośba - zamieńmy słowo \"dzierżawa\" na \"wynajem\" tzn. w Poziomie 1 w Źródle ogrzewania (dwie pozycje): \"Kocioł gazowy z wynajmowanym zbiornikiem LPG\" i \"Instalacja hybrydowa (pompa ciepła z kotłem gazowym LPG i wynajmowanym przydomowym zbiornikiem)\", a także w Składnikach kosztu \"Roczny koszt wynajmu zbiornika LPG\"": ""
+  }
+}
